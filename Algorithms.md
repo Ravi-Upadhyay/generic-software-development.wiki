@@ -16,9 +16,12 @@ ___
 ## Classification of Algorithms (Types)
 
 1. Bruteforce Algorithm
-2. Searching Algorithm
-3. Sorting Algorithm
-4. Divide and Conquer Algorithm
-5. Hashing Algorithm
-6. Greedy Algorithm 
-
+2. Recursive Algorithm
+3. Backtracking Alogrithm
+4. Searching Algorithm
+5. Sorting Algorithm
+6. Hashing Algorithm
+7. Divide and Conquer Algorithm
+8. Greedy Algorithm 
+9. Dynamic Programming Algorithm
+10. Randmised Algorithm
