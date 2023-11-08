@@ -1,4 +1,4 @@
-# Software Terminologies
+# Terminologies in software development
 
 - Higher Order Functions
 
